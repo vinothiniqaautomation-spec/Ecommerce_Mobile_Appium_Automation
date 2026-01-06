@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+<groups>
+<run>
+<include name="Smoke"></include>
+</run>
+</groups>
+<listeners>
+<listener class-name="org.winqa.mobile.testutils.Listeners"/>
+</listeners>
+
+  <test thread-count="5" name="Mobile Automation - Fill Form">
+    <classes>
+      <class name="org.winqa.mobile.test.Ecommerce_HomePage"/>
+      
+    </classes>
+  </test>
+   <test thread-count="5" name="Mobile E2E test Automation">
+    <classes>
+      
+      <class name="org.winqa.mobile.test.Ecommerce_General_Store"/>
+    </classes>
+  </test>
+</suite> 
